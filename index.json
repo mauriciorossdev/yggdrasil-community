@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "ejemplo-reloj",
+   "kind": "complemento",
+   "name": "Reloj de ejemplo",
+   "version": "1.0.0",
+   "description": "Muestra la hora. Sirve de plantilla para tu primer paquete.",
+   "author": "mauriciorossdev",
+   "license": "MIT",
+   "tags": [
+    "reloj",
+    "plantilla"
+   ],
+   "views": [
+    "tab"
+   ],
+   "permissions": [],
+   "warnings": [],
+   "path": "complementos/ejemplo-reloj/package.yggpkg.json",
+   "sha256": "4de8d05ad16d556bc2c0c92fab8d9462d2f7874fcb5a2d8881d07b6d68c13834",
+   "size": 1163,
+   "commit": "",
+   "updatedAt": ""
+  }
+ ]
+}

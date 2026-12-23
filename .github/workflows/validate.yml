@@ -2,7 +2,7 @@ name: Validate
 
 on:
   pull_request:
-    paths: ["complementos/**", "lib/**", "scripts/**", "test/**"]
+    paths: ["complementos/**", "temas/**", "lib/**", "scripts/**", "test/**"]
   push:
     branches: [main]
 

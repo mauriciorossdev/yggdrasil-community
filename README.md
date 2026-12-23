@@ -1,6 +1,6 @@
 # Yggdrasil community catalog
 
-Complementos that people share for [Yggdrasil](https://github.com/mauriciorossdev/yggdrasilOS). Everything here is MIT-licensed.
+Complementos and themes that people share for [Yggdrasil](https://github.com/mauriciorossdev/yggdrasilOS). Everything here is MIT-licensed.
 
 A **complemento** is a small app (HTML, JS and CSS) that runs inside Yggdrasil in a sandbox. This repository holds
 the ones people chose to share.
@@ -12,6 +12,8 @@ the ones people chose to share.
 
 Installing a complemento means running someone else's code on your computer. The app shows you every file and the
 permissions it asks for, installs it as a draft, and does nothing until you accept. Read what it shows you.
+
+A **theme** is four colors and a corner style, in `temas/<id>/`. It has no code.
 
 ## Sharing one
 

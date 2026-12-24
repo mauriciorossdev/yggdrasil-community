@@ -23,6 +23,31 @@
    "size": 1163,
    "commit": "3812753f43349f69616226ad9afce03b9d9d7244",
    "updatedAt": "2026-12-09T16:03:30-03:00"
+  },
+  {
+   "id": "rosa-pastel",
+   "kind": "theme",
+   "name": "Rosa pastel",
+   "version": "1.0.0",
+   "description": "Tema claro en tonos rosa. Sirve de plantilla para tu primer tema.",
+   "author": "mauriciorossdev",
+   "license": "MIT",
+   "tags": [
+    "claro",
+    "rosa"
+   ],
+   "theme": {
+    "bg": "#fff0f5",
+    "surface": "#ffffff",
+    "text": "#4a2a3a",
+    "accent": "#d6336c",
+    "paneCorners": "rounded"
+   },
+   "path": "temas/rosa-pastel/theme.json",
+   "sha256": "5d49d018405669c14fc49fd9bc706ab9a93076474ff00936b85be80f13414766",
+   "size": 256,
+   "commit": "a7f9835e6309d670c92897e242e37dab1a9437d1",
+   "updatedAt": "2026-12-23T20:57:43-03:00"
   }
  ]
 }

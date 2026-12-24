@@ -1,0 +1,14 @@
+{
+  "kind": "theme",
+  "formatVersion": 1,
+  "id": "rosa-pastel",
+  "name": "Rosa pastel",
+  "version": "1.0.0",
+  "theme": {
+    "bg": "#fff0f5",
+    "surface": "#ffffff",
+    "text": "#4a2a3a",
+    "accent": "#d6336c",
+    "paneCorners": "rounded"
+  }
+}

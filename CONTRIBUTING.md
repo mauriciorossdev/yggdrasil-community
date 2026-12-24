@@ -1,4 +1,4 @@
-# Sharing a complemento
+# Sharing a complemento or a theme
 
 ## 1. Export it
 
@@ -48,6 +48,25 @@ author or a maintainer can change an existing folder.
 - It collects data, tries to reach out beyond what its manifest declares, or hides what the code does.
 - It is a copy of someone else's work without credit, or it has no clear purpose.
 - Minified or obfuscated code: reviewers must be able to read it.
+
+## Sharing a theme
+
+In Yggdrasil, open **Settings → Appearance**, save your colors under **My themes** and click **Export**. Then add:
+
+```
+temas/<id>/
+  theme.json   the file you exported, renamed
+  meta.json
+```
+
+The folder name must be the `id` inside `theme.json`. `meta.json` has the same `author`, `license` and `tags` as
+above, plus a `description` of at most 200 characters.
+
+A theme is only its four colors and the corner style: CI refuses any other field, and text that cannot be read on the
+background. To update one, raise `version` in `theme.json`.
+
+Do not submit themes named after or imitating characters, brands or works that belong to someone else. You can make
+one for yourself in the app; it just does not go in the catalog.
 
 ## Run the checks yourself
 

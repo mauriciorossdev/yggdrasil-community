@@ -1,10 +1,10 @@
 name: Index
 
-# Keeps index.json in step with complementos/. Nobody edits that file by hand.
+# Keeps index.json in step with complementos/ and temas/. Nobody edits that file by hand.
 on:
   push:
     branches: [main]
-    paths: ["complementos/**", "scripts/build-index.mjs", "lib/**"]
+    paths: ["complementos/**", "temas/**", "scripts/build-index.mjs", "lib/**"]
 
 permissions:
   contents: write

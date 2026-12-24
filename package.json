@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "Complementos shared by the Yggdrasil community",
+  "description": "Complementos and themes shared by the Yggdrasil community",
   "scripts": {
     "validate": "node scripts/validate.mjs",
     "index": "node scripts/build-index.mjs",
